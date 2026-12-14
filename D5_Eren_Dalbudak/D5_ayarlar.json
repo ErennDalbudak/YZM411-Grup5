@@ -1,0 +1,30 @@
+{
+  "seed": 411,
+  "sizes": [
+    128,
+    224
+  ],
+  "resize": [
+    146,
+    256
+  ],
+  "C": 0.1,
+  "lr": 0.0003,
+  "epochs": 4,
+  "batch_size": 64,
+  "weight_decay": 0.01,
+  "optimizer": "AdamW",
+  "augmentation": "yok",
+  "train_per_class": 45,
+  "val_per_class": 15,
+  "control_per_class": 25,
+  "hardware": "GPU: Tesla T4",
+  "versions": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "scikit-learn": "1.6.1"
+  },
+  "model": "torchvision 0.29.1+cu130 ResNet18_Weights.IMAGENET1K_V1 (sha256 f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec)",
+  "manifest": "D4 algoritması ile yeniden üretildi; orijinal CSV yüklenmedi, birebir dosya kontrolü yapılmadı."
+}
